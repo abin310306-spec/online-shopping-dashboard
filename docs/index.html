@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online shopping dashboard</title>
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>.plot .cols{--ny:10}.row-v{white-space:nowrap}.plain{margin-left:auto}@media (min-width:72rem){.col6{grid-column:span 6}}</style>
+</head>
+<body>
+<div class="shell">
+  <header class="top">
+    <a class="brand" href="#summary"><span class="brand-t"><b>Online shopping</b><small>One year of sessions · UCI</small></span></a>
+    <button class="tool plain" id="theme" type="button">Light / dark</button>
+  </header>
+  <main>
+    <div class="alert" id="alert" role="alert" hidden></div>
+    <section class="sec" id="summary">
+      <div class="head"><p class="kick">Purchase behaviour analysis</p><h1 id="title"></h1><p class="lede" id="lede"></p></div>
+      <div class="grid">
+        <div class="kpis" id="kpis"></div>
+        <article class="pane focal gauge-tile"><header class="ph"><h2>Purchase rate</h2></header><div class="gauge" id="gauge"></div><div class="g-note" id="g-note"></div></article>
+        <article class="pane chart-pane"><header class="ph wrap-h"><div><h2 id="c-h"></h2><p class="sub">November is marked in teal.</p></div><div class="seg" id="c-seg" role="group" aria-label="Chart measure"></div></header><div class="plot" id="plot"></div></article>
+      </div>
+    </section>
+    <section class="sec" id="behaviour">
+      <div class="head"><h2>What buyers do differently</h2><p class="lede">Purchase rate by group. Pick a visitor type to filter this section.</p></div>
+      <div class="seg tabs-year" id="v-seg" role="group" aria-label="Visitor type"></div>
+      <div class="grid" id="groups"></div>
+    </section>
+    <section class="sec" id="opportunities">
+      <div class="head"><h2>Where the lost sessions are</h2><p class="lede">Visitor type and bounce rate, ranked by sessions that ended without a purchase.</p></div>
+      <article class="pane table-pane"><div class="table-wrap" tabindex="0"><table id="cand"></table></div></article>
+    </section>
+    <section class="sec" id="findings">
+      <div class="head"><h2>Findings</h2></div>
+      <div class="finds" id="finds"></div>
+      <aside class="open-q"><span class="q" aria-hidden="true">?</span><div><h3>Open question</h3><p id="p-q"></p></div></aside>
+    </section>
+    <section class="sec" id="method"><div class="head"><h2>Method</h2></div><article class="pane notes-pane"><ul class="notes" id="notes"></ul></article></section>
+  </main>
+  <footer class="foot"><p>Data: Sakar, C. &amp; Kastro, Y. (2018), <a href="https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset">Online Shoppers Purchasing Intention Dataset</a>, UCI Machine Learning Repository, CC BY 4.0.</p></footer>
+</div>
+<div class="tip" id="tip" hidden></div>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
