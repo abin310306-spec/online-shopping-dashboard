@@ -31,8 +31,8 @@ Then open `docs/index.html`. R 4.0 or newer, no packages needed.
 
 ## Method notes
 
-- 125 rows are exact copies of another row. They are kept, since two visits can look identical.
-- `PageValues` is left out because it is calculated from transactions.
+- 125 rows are exact copies of another row. I kept them, since two visits can look identical.
+- I left out `PageValues` because the store calculates it from transactions.
 - There is no data for January or April. February has only 184 sessions.
 
 ## Data
