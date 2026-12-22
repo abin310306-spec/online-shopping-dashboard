@@ -2,6 +2,8 @@
 
 A dashboard built from 12,330 sessions of one online store, covering ten months of one year. Analysis in base R, page in plain HTML, CSS and JavaScript.
 
+**Live dashboard:** https://abin310306-spec.github.io/online-shopping-dashboard/
+
 ## Findings
 
 - 15.5% of sessions end in a purchase.
