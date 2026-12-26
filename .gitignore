@@ -2,3 +2,12 @@ data/clean/
 .Rhistory
 .RData
 .Rproj.user/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.netlify/
+.vercel/
